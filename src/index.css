@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Space+Mono:wght@700&display=swap');
+
+@theme {
+  --color-background: #000000;
+  --color-primary: #ccff00;
+  --color-caution-orange: #FF5C00;
+  --color-secondary-container: #00eefc;
+  --color-surface-container: #111111;
+  --color-surface-container-high: #1a1a1a;
+  --color-on-background: #ffffff;
+  --color-on-surface-variant: #cccccc;
+  --color-outline-variant: #333333;
+
+  --font-headline-lg: 'Bricolage Grotesque', sans-serif;
+  --font-label-caps: 'Space Mono', monospace;
+  --font-body-md: 'IBM Plex Mono', monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-body-md antialiased;
+  }
+}
